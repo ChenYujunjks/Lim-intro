@@ -21,9 +21,7 @@ export default function Hero() {
         animate={{ opacity: 1 }}
         transition={{ delay: 0.3 }}
       >
-        Senior CS student at <strong>NYU Shanghai (Class of 2025)</strong>{" "}
-        <br />
-        and MSCS student at <strong>NYU Courant</strong>.
+        MSCS student at <strong>NYU Courant</strong>.
       </motion.p>
 
       <TypeAnimation
