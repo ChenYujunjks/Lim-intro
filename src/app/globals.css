@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-background: hsl(42 40% 95%);
+  --color-foreground: hsl(222 47% 11%);
+  --color-brand: hsl(242 85% 65%);
+  --color-card-border: hsl(210 15% 90%);
+  --color-muted-foreground: hsl(220 10% 42%);
+}
+
+.dark {
+  --color-background: hsl(222 47% 7%);
+  --color-foreground: hsl(210 40% 96%);
+  --color-brand: hsl(242 100% 72%);
+  --color-card-border: hsl(216 12% 20%);
+  --color-muted-foreground: hsl(220 15% 70%);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased leading-relaxed;
+  }
+
+  a {
+    @apply underline-offset-2 hover:underline decoration-brand;
+  }
+}
